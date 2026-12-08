@@ -63,8 +63,11 @@ public:
       .kv_rating = 320,
       .current_limit = 1.0f,
       .foc_type = espp::detail::FocType::SPACE_VECTOR_PWM,
-      .driver = motor_driver_, // NOTE: user cannot override this
-      .sensor = encoder_,      // NOTE: user cannot override this
+      // set by init_motor() (the user cannot override them); not copied from
+      // motor_driver_ / encoder_ here, which are declared (so constructed)
+      // after this member
+      .driver = nullptr,
+      .sensor = nullptr,
       .velocity_pid_config =
           {
               .kp = 0.020f,
