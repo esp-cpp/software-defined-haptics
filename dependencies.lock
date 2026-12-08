@@ -1,6 +1,6 @@
 dependencies:
   espp/adc:
-    component_hash: 47099f376910ceb24320c63e6e0774ce83381f3fc0cd2533c3a3fc0436352bbd
+    component_hash: 03b5cf4a4187d5aca6d5581751baea80f805ebfd95a9459e1e5aefa62e824c96
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -16,9 +16,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/base_component:
-    component_hash: 5651445974f90d0686116afaec12615f1552632713cbc194bb984062799c3350
+    component_hash: 9233dfebfba4c659e82b0981dcfeaaffe63990a70e242c8150262dc79a0eb0e4
     dependencies:
     - name: espp/logger
       registry_url: https://components.espressif.com
@@ -30,9 +30,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/base_peripheral:
-    component_hash: 16772a02f5cd2f5521c0a1c2fe2724c57076ac12d42f843dc9ffdc501601affa
+    component_hash: eb4945d3593072f7bf3ed9e4e8e3b6d2cc6adc30caddd487971925e32dff1c7e
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -44,9 +44,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/bldc_driver:
-    component_hash: 0ad45559fc66c0f70101a86d7db4f70e696aaf990b8ff9a6c47e4b2d7c750736
+    component_hash: 356825d318248ea795dfeba111ce032c3f086872e4364a292f0f54473a9ad73f
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -58,9 +58,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/bldc_haptics:
-    component_hash: e63b062f95cf7bbc5dd468e31c11d2d7a8caa7fab67c0862c6fe841df2c80eaf
+    component_hash: de302ab046eec332d1e6fd1299339866d92cea69773f0073febab3cd25ed013a
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -92,9 +92,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/bldc_motor:
-    component_hash: 7122764ec6e6f844e7cff6f79ad52362182aa451a9b66dfc941238986cfcd31f
+    component_hash: 10f687691939f20773c4f2d41fa988effab4c8e83d960d78ad4d4c1776cc4c53
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -122,9 +122,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/bldc_types:
-    component_hash: d152c20c1346b479d232e9c4814acf03acb969c8e67b9a310265813e49f6753b
+    component_hash: 4656f15dd0352b5f1aca8bc3ddc9f0b55a2c9b2c3208234993438f7c1449d9cf
     dependencies:
     - name: espp/format
       registry_url: https://components.espressif.com
@@ -136,9 +136,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/cli:
-    component_hash: 495bd10e340b1be69889cad02b7ad5113fac403b6afd14ed35b41d8fea78a3d7
+    component_hash: f14b8b950bc6604a8929ae1f1172b1946d006aec0d307ed3697a86fc93b9b4f0
     dependencies:
     - name: espp/logger
       registry_url: https://components.espressif.com
@@ -150,9 +150,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/filters:
-    component_hash: 5ea654ccdc7118bd4b6881f7b8f6d7315da58dcd14e5ab515189d68d41483d2c
+    component_hash: b39659b4949c21ae1d356038b64255bb0aec82c29e929531ac7432c5aa8434f3
     dependencies:
     - name: espp/format
       registry_url: https://components.espressif.com
@@ -172,9 +172,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/format:
-    component_hash: 6fac1268bda6124e276943c8c85d406b8142b99ffcfab2025d313119315004a8
+    component_hash: 8943d31ce54bb8337eb4b737b4369a991f82907101d7320d30615bad72dbc82b
     dependencies:
     - name: idf
       require: private
@@ -182,9 +182,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/i2c:
-    component_hash: ba2a26a1003e4f65be7ff2576c155f23458d2a53a6a2330bcd5564346abd3724
+    component_hash: 585cd480d206ce51db4cbe372896b457e5763a67a46d2919d77e0f1d1e632678
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -204,9 +204,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/interrupt:
-    component_hash: faeaeb17cd9927de42d7986e15d63498667dfb30501e5347481fceecb6ea79d5
+    component_hash: 93b973ed11034a0d4f060b7f8f575812eb73c32d9a5e3ef643b1c4d1cf9ca1c9
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -222,9 +222,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/led:
-    component_hash: 2adcd93897a732d6b2b372c83c54c854fc4cb7601f4e2f3c8d3766cdd44e983c
+    component_hash: 2ce8b445eba5a146e2964a57ccab60e7590cb93b90f55817f2f5d934459c0643
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -240,9 +240,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/logger:
-    component_hash: 061e900870fecd8e9ce74f47dbc0fed541a993eed9e4d7d7835d4d6506ba1d23
+    component_hash: 1a7b58085556783f7bcc51372b8f3bfa2692b164945437b85fdc2b4d52fc80a5
     dependencies:
     - name: espp/format
       registry_url: https://components.espressif.com
@@ -254,9 +254,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/magnetic_encoder:
-    component_hash: 3a323cabae005679bc993ec8e27c3e5f314c584e7dac211d670f5cf2bef4572c
+    component_hash: 87b6e51d632760d2bd783cceb48f12e305b34ea2b1a2362fce0b4ba4632edbf4
     dependencies:
     - name: espp/base_peripheral
       registry_url: https://components.espressif.com
@@ -272,9 +272,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/math:
-    component_hash: 34da2b7150e5b89baa0c1757afc9bd2d0d6f8ad09a1c62196386e7fc039fc6a0
+    component_hash: b555e45329d2dfc488f178b4994f1404f0605cb88872b64cd1c6c15041ab51f7
     dependencies:
     - name: espp/format
       registry_url: https://components.espressif.com
@@ -286,9 +286,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/motorgo-mini:
-    component_hash: 6053a24ec8e49681b40370b25d1f096c9da4c655c904f03e85580a176c18bfb3
+    component_hash: 7a69d8be94e39ace0d181058e5ed34e9165aae338ab0b4b3843855a14828d99f
     dependencies:
     - name: espp/adc
       registry_url: https://components.espressif.com
@@ -350,9 +350,9 @@ dependencies:
       type: service
     targets:
     - esp32s3
-    version: 1.2.0
+    version: 1.5.1
   espp/mt6701:
-    component_hash: e30440f6c87ce1894c4d6190777292eb3d6be7da8d70709897c154136336fd8d
+    component_hash: 46a1b6b688adec449caeeeef27aefab29d64ec88ea007c16461ad225f2aaab86
     dependencies:
     - name: espp/base_peripheral
       registry_url: https://components.espressif.com
@@ -372,9 +372,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/pid:
-    component_hash: 00bcad024c44e838740b9b47c1470835c2c1da563c0a939151fb765e4b30d272
+    component_hash: afb319cbc8d63b7f7544d924de3a6fd0f559ae0df74a362b6e56acab840ae3e9
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -386,9 +386,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com/
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/spi:
-    component_hash: afe0209bc3419bf52f0345764b945bf33afc51328e6c9b4aefc51c6e4d3857b8
+    component_hash: a8b3712e6798ab259adf2b2f696d711ffa747de5819a28678987759eb058b885
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -404,9 +404,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/task:
-    component_hash: 9de5b542f07568a6dbd17daf85f8f8b1927dc366a9912b07a1c0cec40e74cb83
+    component_hash: 5ee5a404719832350a135e6e05f3e923d8bbc37642e581e9ea942ee21146f32c
     dependencies:
     - name: espp/base_component
       registry_url: https://components.espressif.com
@@ -418,9 +418,9 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espp/timer:
-    component_hash: 82e149279b7ca2793b0ac10a9d50f28bd1f721bced011ad787d21809717a1425
+    component_hash: a4ca613034389239e19e44fad9b6f03d446a3fa6c684f29cf44f5cc0ec63e10a
     dependencies:
     - name: espp/task
       registry_url: https://components.espressif.com
@@ -432,7 +432,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.2.0
+    version: 1.5.1
   espressif/esp-dsp:
     component_hash: ed9ac175b14e0414399a2b33c525579414b5bad19a2a67b12ea212def96f9a98
     dependencies:
@@ -446,7 +446,7 @@ dependencies:
   idf:
     source:
       type: idf
-    version: 6.0.1
+    version: 6.1.0
 direct_dependencies:
 - espp/bldc_driver
 - espp/bldc_haptics
@@ -459,6 +459,6 @@ direct_dependencies:
 - espp/mt6701
 - espp/pid
 - idf
-manifest_hash: 51a441b07c8fcb224feecb225df7992e1db285abf68ad0c5d4be80f54d444ef0
+manifest_hash: 2e8c8861ca29323f0fb897de9a553fea12d6bdd29ce90676aa4a8715339bf45c
 target: esp32s3
 version: 3.0.0

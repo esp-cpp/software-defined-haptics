@@ -2,7 +2,7 @@
 dependencies:
   ## Required IDF version
   idf:
-    version: '>=4.1.0'
+    version: '>=6.1'
   # # Put list of dependencies here
   # # For components maintained by Espressif:
   # component: "~1.0.0"
@@ -14,10 +14,10 @@ dependencies:
   #   # `public` flag doesn't have an effect dependencies of the `main` component.
   #   # All dependencies of `main` are public by default.
   #   public: true
-  espp/filters: '>=1.0'
-  espp/math: '>=1.0'
-  espp/mt6701: '>=1.0'
-  espp/pid: '>=1.0'
-  espp/bldc_driver: '>=1.0'
-  espp/bldc_motor: '>=1.0'
-  espp/i2c: '>=1.0'
+  espp/filters: '>=1.5.1'
+  espp/math: '>=1.5.1'
+  espp/mt6701: '>=1.5.1'
+  espp/pid: '>=1.5.1'
+  espp/bldc_driver: '>=1.5.1'
+  espp/bldc_motor: '>=1.5.1'
+  espp/i2c: '>=1.5.1'
