@@ -37,10 +37,13 @@ jobs:
         esp_idf_version: ${{ env.IDF_VERSION }}
         target: ${{ matrix.build.target }}
         path: ${{ matrix.build.path }}
-        command: ${{ matrix.build.command }}
+        command: |
+          set -e
+          ${{ matrix.build.command }}
+          idf.py size --format json2 --output-file build/idf_size.json
 
     - name: Determine Size Delta
-      uses: esp-cpp/esp-idf-size-delta@v1
+      uses: esp-cpp/esp-idf-size-delta@feat/build-command
       # only run this on the motorgo build
       if: ${{ matrix.build.name == 'motorgo' }}
       with:
@@ -50,3 +53,5 @@ jobs:
         idf_version: ${{ env.IDF_VERSION }}
         idf_component_manager: ${{ env.IDF_COMPONENT_MANAGER }}
         flash_total_override: ${{ env.FLASH_TOTAL_OVERRIDE }}
+        head_size_json: build/idf_size.json
+        build_command: ${{ matrix.build.command }}
