@@ -80,7 +80,7 @@ jobs:
       # (and the next release) use as their base instead of building it; on a
       # release, also add the size delta to the release notes
       if: ${{ matrix.build.name == 'motorgo' }}
-      uses: esp-cpp/esp-idf-size-delta@feat/build-command
+      uses: esp-cpp/esp-idf-size-delta@v1
       with:
         app_name: ${{ env.APP_NAME }}
         app_path: "."

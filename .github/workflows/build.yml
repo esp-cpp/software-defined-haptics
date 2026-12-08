@@ -43,7 +43,7 @@ jobs:
           idf.py size --format json2 --output-file build/idf_size.json
 
     - name: Determine Size Delta
-      uses: esp-cpp/esp-idf-size-delta@feat/build-command
+      uses: esp-cpp/esp-idf-size-delta@v1
       # only run this on the motorgo build
       if: ${{ matrix.build.name == 'motorgo' }}
       with:
